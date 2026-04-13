@@ -1,0 +1,7 @@
+{
+  "name": "PrimeEstate - Luxury Real Estate",
+  "description": "A premium real estate platform featuring high-end property listings, interactive search, and a secure admin dashboard.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
